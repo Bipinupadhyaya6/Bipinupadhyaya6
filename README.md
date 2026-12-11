@@ -1,217 +1,120 @@
 <div align="center">
 
-# ⚡ SEMICONDUCTOR · DV JOURNEY
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0D9488&height=200&section=header&text=Bipin%20Upadhyaya&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Design%20Verification%20Engineer&descAlignY=60&descSize=17" alt="Bipin Upadhyaya — Aspiring Design Verification Engineer"/>
 
-### From zero to Design Verification Engineer
+# Hi, I'm Bipin Upadhyaya 👋
 
-**Learn. Build. Verify. Repeat.**
+**Semiconductor & VLSI Enthusiast | Digital Design | Design Verification**
 
-![Focus](https://img.shields.io/badge/FOCUS-Design_Verification-0D9488?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-Starting_Out-2563EB?style=for-the-badge)
-![Target](https://img.shields.io/badge/TARGET-2028-7C3AED?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=550&lines=Exploring+the+world+of+semiconductors;Learning+Verilog+and+SystemVerilog;Building+towards+Design+Verification;Learn.+Build.+Verify.+Repeat." alt="Exploring semiconductor engineering and design verification"/>
 
-[About](#-about-this-journey) • [Roadmap](#-learning-roadmap) • [Projects](#-project-portfolio) • [Daily log](#-daily-learning-log) • [Resources](#-learning-resources)
+[![GitHub](https://img.shields.io/badge/GitHub-Bipinupadhyaya6-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bipinupadhyaya6)
+![Career focus](https://img.shields.io/badge/FOCUS-VLSI%20%2F%20DV-0D9488?style=for-the-badge)
+![Goal](https://img.shields.io/badge/GOAL-2028-7C3AED?style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 About this journey
+## 🚀 About Me
 
-I am an aspiring **Design Verification (DV) Engineer** starting from the fundamentals of semiconductors and digital electronics. My goal is to develop a strong foundation in chip design, learn to verify complex digital systems, and build a practical VLSI portfolio by 2028.
+I am an aspiring **Design Verification Engineer** with a growing interest in semiconductor technology, computer architecture, and digital hardware.
 
-This repository is my personal engineering learning journal. I will document concepts, code, simulations, test results, mistakes, fixes, and milestones as I progress.
+I am starting my journey from the fundamentals and building toward a career in VLSI. My goal is to understand how chips work, design digital logic, and develop verification environments that help make silicon reliable.
 
-> **My engineering mindset:** A design is not finished merely because it compiles — it must be tested, understood, and verified.
+- 🌱 **Currently learning:** Semiconductor fundamentals and digital electronics.
+- 🔬 **Career focus:** Pre-silicon functional verification.
+- 💻 **Exploring next:** Verilog, SystemVerilog, UVM and hardware debugging.
+- 🎯 **Mission:** Develop industry-oriented DV skills and a practical portfolio by 2028.
+- 📖 **Learning philosophy:** Document the process, test every design, and improve consistently.
 
-## 🎯 Career focus
+> Reliable hardware begins with thoughtful design and thorough verification.
 
-| Focus area | My objective |
-| :--- | :--- |
-| **Digital design** | Understand how digital circuits and RTL designs work |
-| **Functional verification** | Develop self-checking testbenches that detect bugs |
-| **SystemVerilog & UVM** | Learn reusable verification environments and methodology |
-| **Assertions & coverage** | Reason about correctness, test completeness and corner cases |
-| **Debugging** | Analyze waveforms, reproduce failures and explain root causes |
-| **Memory verification** | Learn SRAM/DRAM fundamentals and memory controller behavior |
-
-## 🧭 Learning roadmap
-
-```mermaid
-flowchart TD
-    A["01 · Electronics & Semiconductor Basics"] --> B["02 · Digital Logic & Computer Architecture"]
-    B --> C["03 · Verilog & RTL Design"]
-    C --> D["04 · SystemVerilog & Testbenches"]
-    D --> E["05 · Assertions, Coverage & UVM"]
-    E --> F["06 · Protocols & Memory Verification"]
-    F --> G["07 · Capstone, Portfolio & Interviews"]
-```
-
-| Phase | Target period | Core topics | Status |
-| :--- | :--- | :--- | :--- |
-| 01 | Jan–Feb 2027 | Semiconductor fundamentals, MOSFET, CMOS, basic circuits | ⬜ Planned |
-| 02 | Mar–Jun 2027 | Digital logic, FSM, Linux, Git, Python, C, CPU architecture | ⬜ Planned |
-| 03 | Jul–Oct 2027 | Verilog, RTL design, simulation, UART, FIFO, SPI | ⬜ Planned |
-| 04 | Nov–Dec 2027 | SystemVerilog, interfaces, OOP, reference models, testbenches | ⬜ Planned |
-| 05 | Jan–Apr 2028 | SVA, coverage, constrained random, UVM, regression | ⬜ Planned |
-| 06 | May–Aug 2028 | APB, AHB/AXI concepts, memory verification, DV capstone | ⬜ Planned |
-| 07 | Sep–Dec 2028 | Portfolio polishing, mock interviews and internships/job applications | ⬜ Planned |
-
-**Legend:** ⬜ Planned · 🟡 In progress · ✅ Completed
-
-## 🛠️ Technology stack to learn
+## 🛠️ Technologies I'm Learning
 
 <div align="center">
 
-![Verilog](https://img.shields.io/badge/Verilog-HDL-0F766E?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-HDL%20%26%20HVL-2563EB?style=flat-square)
-![UVM](https://img.shields.io/badge/UVM-Verification-7C3AED?style=flat-square)
-![SVA](https://img.shields.io/badge/SVA-Assertions-D97706?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+**Hardware Design & Verification**
+
+![Verilog](https://img.shields.io/badge/Verilog-RTL%20Design-0F766E?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-Verification-2563EB?style=for-the-badge)
+![UVM](https://img.shields.io/badge/UVM-Methodology-7C3AED?style=for-the-badge)
+![SVA](https://img.shields.io/badge/SVA-Assertions-D97706?style=for-the-badge)
+![Coverage](https://img.shields.io/badge/Coverage-Functional%20%26%20Code-0D9488?style=for-the-badge)
+
+**Programming & Engineering Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Simulation & Debugging**
+
+![Icarus](https://img.shields.io/badge/Icarus%20Verilog-Simulation-475569?style=flat-square)
+![GTKWave](https://img.shields.io/badge/GTKWave-Waveforms-475569?style=flat-square)
+![EDA Playground](https://img.shields.io/badge/EDA%20Playground-HDL%20Practice-475569?style=flat-square)
+![cocotb](https://img.shields.io/badge/cocotb-Python%20Testbenches-475569?style=flat-square)
 
 </div>
 
-| Category | Planned tools and skills |
+*The badges represent my planned learning stack, not claimed professional proficiency.*
+
+## 🧭 My Semiconductor Roadmap
+
+| Stage | Focus | Progress |
+| :--- | :--- | :--- |
+| **01** | Semiconductor fundamentals & electronics | 🌱 Getting started |
+| **02** | Digital logic & computer architecture | ⬜ Planned |
+| **03** | Verilog & RTL design | ⬜ Planned |
+| **04** | SystemVerilog & self-checking testbenches | ⬜ Planned |
+| **05** | UVM, assertions & functional coverage | ⬜ Planned |
+| **06** | Protocols, memory & advanced verification | ⬜ Planned |
+| **07** | Capstone projects & interview preparation | ⬜ Planned |
+
+## 🧪 Projects on My Radar
+
+| Project | What I plan to learn |
 | :--- | :--- |
-| Fundamentals | Digital electronics, Boolean algebra, CMOS, computer architecture |
-| Hardware description | Verilog, SystemVerilog, synthesizable RTL |
-| Verification | Test planning, UVM, SVA, functional coverage, code coverage |
-| Simulation | Icarus Verilog, Verilator, GTKWave, EDA Playground |
-| Automation | Python, cocotb, Linux shell, Git, CI |
-| Interfaces | UART, SPI, I²C, APB, AHB, AXI |
-| Advanced exploration | DDR/LPDDR concepts, memory verification, CDC, formal verification basics |
+| **8-bit ALU** | Arithmetic logic and self-checking tests |
+| **UART controller** | Serial protocol, timing and error handling |
+| **Synchronous FIFO** | Memory behavior, corner cases and scoreboards |
+| **APB peripheral verification** | Bus protocol, assertions and coverage |
+| **UVM verification environment** | Drivers, monitors, sequences and reusable tests |
+| **Memory verification capstone** | Read/write integrity, regression and debugging |
 
-*These are learning targets, not a list of skills already mastered. Full UVM support depends on the simulator and available access.*
+*Project links and actual test results will be added as I complete them.*
 
-## 🚀 Project portfolio
+## 📈 My Learning Journey
 
-| # | Project | Key verification objective | Status |
-| :---: | :--- | :--- | :--- |
-| 01 | 8-bit ALU | Arithmetic, signed/unsigned edge cases and flags | ⬜ Planned |
-| 02 | Traffic-light FSM | State transitions, invalid states and reset | ⬜ Planned |
-| 03 | UART transmitter/receiver | Framing, loopback and error scenarios | ⬜ Planned |
-| 04 | Synchronous FIFO | Full/empty, pointer wraparound and randomized tests | ⬜ Planned |
-| 05 | SPI controller | Clock timing, bit order and data transfer | ⬜ Planned |
-| 06 | APB peripheral verification | Register behavior, assertions and scoreboard | ⬜ Planned |
-| 07 | UVM verification environment | Agents, sequences, driver, monitor and coverage | ⬜ Planned |
-| 08 | Memory controller verification | Read/write data integrity, burst/corner cases and regression | ⬜ Planned |
+I use GitHub to keep a record of my growth: daily learning notes, HDL practice, projects, simulation waveforms, bugs, fixes, and lessons learned.
 
-### Project quality checklist
+[![Explore repositories](https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0D9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bipinupadhyaya6?tab=repositories)
 
-- [ ] Clear design specification and block diagram
-- [ ] RTL source code and documented interfaces
-- [ ] Self-checking testbench and corner cases
-- [ ] Simulation waveforms and test results
-- [ ] Bug reports, fixes and regression evidence
-- [ ] Reproducible run instructions
-- [ ] Actual coverage/metrics, with remaining gaps noted where applicable
+## 🎯 Goals for 2028
 
-## 📅 Daily learning log
+- [ ] Build strong semiconductor and digital electronics fundamentals
+- [ ] Write and debug synthesizable RTL
+- [ ] Develop self-checking SystemVerilog testbenches
+- [ ] Practice UVM, assertions and coverage-driven verification
+- [ ] Publish reproducible, well-documented semiconductor projects
+- [ ] Prepare for internships and entry-level Design Verification opportunities
 
-I will update this section at the end of each study day. Detailed notes will be saved in `daily-logs/`.
+## 🤝 Let's Connect
 
-| Day | Date | Topic | Study time | Practical evidence | Status |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 001 | — | Introduction to Semiconductors | — | — | ⬜ Planned |
-| 002 | — | Voltage, Current and Resistance | — | — | ⬜ Planned |
-| 003 | — | Ohm’s Law and Basic Circuits | — | — | ⬜ Planned |
+I'm interested in connecting with semiconductor engineers, VLSI learners, and people who enjoy building and verifying digital systems.
 
-<details>
-<summary><b>📝 Copyable daily log template</b></summary>
-
-```markdown
-# Day XXX — YYYY-MM-DD
-
-## Today's objective
--
-
-## Concepts learned
--
-
-## Practical work / code
--
-
-## Tests and results
--
-
-## Problems and how I solved them
--
-
-## Resources used
--
-
-## Study time
-- Theory:
-- Practical:
-
-## Tomorrow's target
--
-
-## Evidence
-- Commit:
-- Screenshot or waveform:
-```
-
-</details>
-
-## 📂 Planned repository structure
-
-```text
-Semiconductor-DV-Journey/
-├── README.md
-├── daily-logs/
-├── fundamentals/
-│   ├── electronics/
-│   ├── semiconductor-devices/
-│   └── digital-logic/
-├── verilog/
-├── systemverilog/
-├── verification/
-│   ├── testbenches/
-│   ├── assertions/
-│   ├── coverage/
-│   └── uvm/
-├── protocols/
-├── projects/
-├── interview-preparation/
-└── resources/
-```
-
-Each completed project will have its own README, RTL files, testbench, and documented results. Folders will be added as learning progresses.
-
-## 📚 Learning resources
-
-| Resource | Learning purpose |
-| :--- | :--- |
-| [ASML – How microchips are made](https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made) | Industry and semiconductor manufacturing overview |
-| [MIT OpenCourseWare – Circuits and Electronics](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/) | Electronics fundamentals |
-| [NPTEL – Digital Circuits and Systems](https://nptel.ac.in/courses/117106114) | Combinational and sequential logic |
-| [Nand2Tetris](https://www.nand2tetris.org/) | Hardware and architecture |
-| [HDLBits](https://hdlbits.01xz.net/) | Verilog practice |
-| [EDA Playground](https://www.edaplayground.com/) | HDL simulation and verification practice |
-| [cocotb documentation](https://docs.cocotb.org/en/stable/) | Python-driven hardware verification |
-| [Accellera UVM](https://www.accellera.org/community/uvm) | Verification methodology and reference resources |
-| [Chips to Startup](https://www.c2s.gov.in/) | India's semiconductor training ecosystem |
-
-## 🏁 2028 goals
-
-- [ ] Build a solid foundation in digital logic and semiconductor devices.
-- [ ] Complete Verilog and SystemVerilog exercises.
-- [ ] Understand verification plans, assertions, coverage and UVM.
-- [ ] Document at least three substantial, reproducible DV projects.
-- [ ] Build a memory or protocol verification capstone.
-- [ ] Prepare for semiconductor internship and entry-level DV interviews.
+[![Follow on GitHub](https://img.shields.io/badge/Follow%20me%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bipinupadhyaya6)
 
 ---
 
 <div align="center">
 
-**Progress over perfection. Consistency over shortcuts.**
+### Learn. Build. Verify. Repeat.
 
-*Every circuit, every test, every bug — one step closer to becoming a Design Verification Engineer.*
+*Every day is a small step toward becoming a better engineer.*
 
-⭐ Follow my learning journey!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0D9488&height=100&section=footer" alt=""/>
 
 </div>
